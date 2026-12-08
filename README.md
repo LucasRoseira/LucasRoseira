@@ -1,7 +1,7 @@
 # Lucas Gomes Roseira
 
 **Desenvolvedor Full Stack** · Sorocaba-SP, Brasil  
-Aberto a vagas remotas (inclusive internacionais) e híbridas na região de São Paulo / Campinas.
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucas--roseira-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/lucas-roseira)
 [![Email](https://img.shields.io/badge/Email-lucas.gomes.roseira%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lucas.gomes.roseira@gmail.com)
