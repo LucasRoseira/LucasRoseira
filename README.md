@@ -35,12 +35,12 @@ Curso Tecnologia em Análise e Desenvolvimento de Sistemas na FATEC Sorocaba (em
 | **Brutal Wizard Chess** | Jogo de xadrez 3D com peças GLB animadas, Modo Brutal, sons de batalha, modo tutorial e login opcional com Google. Nov/2026 – atual. [chess.gomesroseira.com.br](https://chess.gomesroseira.com.br/) |
 | **Migração para Laravel 12 — Agência Kombi** | Liderei a migração de 15 sites de clientes para o Laravel 12: CMS, testes, CI/CD com GitHub Actions, melhorias de SEO e segurança. Repositórios privados da organização. |
 | **QR Controle** | Refatoração completa do sistema. Jun/2026 – atual. [qrcontrole.com.br](https://qrcontrole.com.br/) |
-| **Sorocaba Transparente** | Portal independente de transparência cívica: painel financeiro (TCE-SP), contratos (PNCP), Câmara e vereadores, com fontes citadas e blog editorial. Laravel, Docker e testes automatizados. Dez/2026 – atual. [sorocabatransparente.gomesroseira.com.br](https://sorocabatransparente.gomesroseira.com.br/) · [Repositório](https://github.com/LucasRoseira/sorocaba-transparente) |
+| **Sorocaba Transparente** | Portal independente de transparência cívica: painel financeiro (TCE-SP), contratos (PNCP), Câmara e vereadores, com fontes citadas e blog editorial. Laravel, Docker e testes automatizados. Dez/2026 – atual. [sorocabatransparente.gomesroseira.com.br](https://sorocabatransparente.gomesroseira.com.br/) |
 | **Projeto Ampliar** | Plataforma educacional para a região de Sorocaba: painel administrativo, blog, API, front-end em Next.js, editor de texto TipTap e agenda de alunos e professores. Set/2026 – atual. [ampliar.gomesroseira.com.br](https://ampliar.gomesroseira.com.br/) |
-| **Portfólio pessoal** | Vue 3, TypeScript, Tailwind CSS e GSAP; bilíngue (PT/EN). Set/2026 – atual. [Repositório](https://github.com/LucasRoseira/gomesroseira) · [gomesroseira.com.br](https://gomesroseira.com.br/) |
+| **Portfólio pessoal** | Vue 3, TypeScript, Tailwind CSS e GSAP; bilíngue (PT/EN). Set/2026 – atual. [gomesroseira.com.br](https://gomesroseira.com.br/) |
 | **Sites de clientes** | [TODAH](https://todah.com.br/) · [MP Cardoso e Cardoso](https://www.mpcardosoecardoso.com.br/) · [Renato Amary Empreendimentos](https://www.renatoamary.com.br/) · [Modelação Sorocabana](https://www.modelacaosorocabana.com.br/) · [Advogada Glória Rizkallah](https://www.gloriarizkallahadv.com.br/) |
 
-A maior parte do meu trabalho do dia a dia fica em repositórios privados da organização, por isso a atividade pública mostra apenas uma parte dele. Os repositórios públicos mais antigos deste perfil são projetos de estudo e da faculdade.
+Os projetos atuais (pessoais e da agência) ficam em repositórios privados, por isso a atividade pública mostra apenas uma parte do meu trabalho. Os repositórios públicos deste perfil são projetos anteriores de estudo e da faculdade.
 
 <details>
 <summary><strong>Projetos anteriores</strong></summary>
